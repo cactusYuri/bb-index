@@ -7099,6 +7099,7 @@
  ],
  "changes": [
   "新模型 GPT-6.3 Astra（OpenAI，12-11 发布）：Artificial Analysis 7 项、Vals 6 项，均取 max 档；persistent 模式（单题跑数小时）不收。代码 #1、智能体 #1、科学 #1、知识 #2、推理 #3。还没有数学成绩，暂不进综合榜。",
+  "GPT-6.3 Astra 尚无数学实测。项目负责人决定暂按 GPT-6.2 Astra 的数学分估计，让它先进入综合榜；页面一律标「估计」，正式数学成绩到位后自动撤掉。这只是显示层的估计，不进入任何拟合，「我的尺子」也不使用。",
   "Artificial Analysis 已把 Terminal-Bench 换成 4.1，此前只读 4.0。新增 AA Terminal-Bench 4.1 表（28 个模型，与 4.0 的排序相关 0.99），补上 Amazon Ergo、GLM-5.4、MiniMax M4、Muse Ember 1.1、Ling 3.2 Flash、Qwen4 35B-A3B、Solar Mini 4.5 缺的 Terminal-Bench 成绩；Amazon Ergo、Ling 3.2 Flash、Solar Mini 4.5 首次进入代码榜。",
   "Epoch 新增 Muse Ember 1.1 与 Qwen4 35B-A3B 的成绩（16 条）。Muse Ember 1.1 有了数学成绩，进入综合榜第 20 名。",
   "MathArena 12-10 更新：新增 11 月版 ArXivMath、BrokenArXiv、ArXivLean 和 10 月版 BrokenArXiv；8–10 月的 ArXivMath、BrokenArXiv 与 9 月 ArXivLean 补测了新模型（同一批题目，原有模型逐题成绩一致），换成完整版，旧表标为已停用。",
