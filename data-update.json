@@ -1,8 +1,9 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "version": "v0.1",
  "algorithm": "v6.94",
  "new_models": [
+  "DeepSeek V4.1 Flash-1214",
   "amazon-ergo",
   "flint",
   "glm-5-4",
@@ -16,6 +17,210 @@
  ],
  "note": "分数采用 0–1 标尺。effort 为 null 表示来源未逐模型披露。",
  "observations": [
+  {
+   "model": "gpt-6-3-astra",
+   "raw_model": "gpt-6.3-astra_max",
+   "table_id": "t9fba1894007b8366b7526c2b",
+   "value": 0.9652777777777778,
+   "effort": "max",
+   "source": "Epoch AI",
+   "source_url": "https://epoch.ai/data/benchmark_data.zip",
+   "locator": "gpqa_diamond.csv#2 id=gvdQyWPUD5FSEbqUcERZfi",
+   "benchmark": "Epoch/GPQA diamond",
+   "source_sha256": "c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420"
+  },
+  {
+   "model": "gpt-6-3-astra",
+   "raw_model": "gpt-6.3-astra_max",
+   "table_id": "t12ab19117d7fe72b604821bc",
+   "value": 1.0,
+   "effort": "max",
+   "source": "Epoch AI",
+   "source_url": "https://epoch.ai/data/benchmark_data.zip",
+   "locator": "otis_mock_aime_2024_2025.csv#2 id=mn3ULH3NFWkMLeegb46cG4",
+   "benchmark": "Epoch/OTIS Mock AIME 2024-2025",
+   "source_sha256": "c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420"
+  },
+  {
+   "model": "gpt-6-3-astra",
+   "raw_model": "gpt-6.3-astra_max",
+   "table_id": "t21517b5d7aaaff0d628053ca",
+   "value": 1.0,
+   "effort": "max",
+   "source": "Epoch AI",
+   "source_url": "https://epoch.ai/data/benchmark_data.zip",
+   "locator": "ebr_bench.csv#2 id=hdqPtpHmN8xhsy9xxHyKVy",
+   "benchmark": "Epoch/EBR-bench",
+   "source_sha256": "c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420"
+  },
+  {
+   "model": "gpt-6-3-astra",
+   "raw_model": "gpt-6.3-astra_max",
+   "table_id": "t37728ece57668ee6143ae33e",
+   "value": 0.764,
+   "effort": "max",
+   "source": "Epoch AI",
+   "source_url": "https://epoch.ai/data/benchmark_data.zip",
+   "locator": "simpleqa_verified.csv#2 id=cnzrMBAd97Wsv2tLZjbGPD",
+   "benchmark": "Epoch/SimpleQA Verified",
+   "source_sha256": "c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420"
+  },
+  {
+   "model": "gpt-6-3-astra",
+   "raw_model": "gpt-6.3-astra_max",
+   "table_id": "tc39c561cdc19738b34d11fdd",
+   "value": 0.3088235294117647,
+   "effort": "max",
+   "source": "Epoch AI",
+   "source_url": "https://epoch.ai/data/benchmark_data.zip",
+   "locator": "frontiermath_erdos.csv#2 id=01a269b4-94cd-723a-b0c3-a95c32da48f7",
+   "benchmark": "Epoch/FrontierMath-Erdos",
+   "source_sha256": "c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420"
+  },
+  {
+   "model": "gpt-6-3-astra",
+   "raw_model": "gpt-6.3-astra_max",
+   "table_id": "tec0558fc5532c855e876a885",
+   "value": 0.8916666666666667,
+   "effort": "max",
+   "source": "Epoch AI",
+   "source_url": "https://epoch.ai/data/benchmark_data.zip",
+   "locator": "furniture_assembly.csv#2 id=Y6mYeUHY3FT4Nhjjd6sRtc",
+   "benchmark": "Epoch/Furniture Assembly",
+   "source_sha256": "c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash-1214",
+   "raw_model": "deepseek-v4.1-flash-1214",
+   "table_id": "t62b71756546e8211ec803795a",
+   "value": 0.45799999999999996,
+   "effort": null,
+   "source": "LiveBench",
+   "source_url": "https://livebench.ai/data/20261106/table.csv",
+   "locator": "livebench_20261106#8 long_agentic",
+   "benchmark": "LiveBench2/long_agentic / 2026-11-06",
+   "source_sha256": "fac59a6e40afb43e0b3d42ece648547bdb7ff4e64b415399dba159a7415f4434"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash-1214",
+   "raw_model": "deepseek-v4.1-flash-1214",
+   "table_id": "t629277387334d0dedf3b9a7bc",
+   "value": 0.9109999999999999,
+   "effort": null,
+   "source": "LiveBench",
+   "source_url": "https://livebench.ai/data/20261106/table.csv",
+   "locator": "livebench_20261106#8 reasoning",
+   "benchmark": "LiveBench2/reasoning / 2026-11-06",
+   "source_sha256": "fac59a6e40afb43e0b3d42ece648547bdb7ff4e64b415399dba159a7415f4434"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash-1214",
+   "raw_model": "deepseek-v4.1-flash-1214",
+   "table_id": "t62055d82ad7d02717be8406f7",
+   "value": 0.8109999999999999,
+   "effort": null,
+   "source": "LiveBench",
+   "source_url": "https://livebench.ai/data/20261106/table.csv",
+   "locator": "livebench_20261106#8 coding",
+   "benchmark": "LiveBench2/coding / 2026-11-06",
+   "source_sha256": "fac59a6e40afb43e0b3d42ece648547bdb7ff4e64b415399dba159a7415f4434"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash-1214",
+   "raw_model": "deepseek-v4.1-flash-1214",
+   "table_id": "t62561afa920f4fee25ed60cf8",
+   "value": 0.708,
+   "effort": null,
+   "source": "LiveBench",
+   "source_url": "https://livebench.ai/data/20261106/table.csv",
+   "locator": "livebench_20261106#8 browser",
+   "benchmark": "LiveBench2/browser / 2026-11-06",
+   "source_sha256": "fac59a6e40afb43e0b3d42ece648547bdb7ff4e64b415399dba159a7415f4434"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash-1214",
+   "raw_model": "deepseek-v4.1-flash-1214",
+   "table_id": "t62c3cd92c75af33ea03b7aaf5",
+   "value": 0.794,
+   "effort": null,
+   "source": "LiveBench",
+   "source_url": "https://livebench.ai/data/20261106/table.csv",
+   "locator": "livebench_20261106#8 data_analysis",
+   "benchmark": "LiveBench2/data_analysis / 2026-11-06",
+   "source_sha256": "fac59a6e40afb43e0b3d42ece648547bdb7ff4e64b415399dba159a7415f4434"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash-1214",
+   "raw_model": "deepseek-v4.1-flash-1214",
+   "table_id": "t622169b77c392bf7aa5a189d1",
+   "value": 0.8240000000000001,
+   "effort": null,
+   "source": "LiveBench",
+   "source_url": "https://livebench.ai/data/20261106/table.csv",
+   "locator": "livebench_20261106#8 research",
+   "benchmark": "LiveBench2/research / 2026-11-06",
+   "source_sha256": "fac59a6e40afb43e0b3d42ece648547bdb7ff4e64b415399dba159a7415f4434"
+  },
+  {
+   "model": "gpt-6-3-astra",
+   "raw_model": "gpt-6.3-astra",
+   "table_id": "t4f4abbf9d3f9df6965c7d377",
+   "value": 0.8575728770595691,
+   "effort": null,
+   "source": "Kaggle",
+   "source_url": "https://www.kaggle.com/api/v1/benchmarks/google/facts-parametric/leaderboard",
+   "locator": "rows[0] Score",
+   "benchmark": "FACTS Parametric / taskVersion 5 / Score",
+   "source_sha256": "1b11ad8b46bc3c528d8615a727ba2d38ca2a4e3872fb45346c504c300a884175"
+  },
+  {
+   "model": "gpt-6-3-astra",
+   "raw_model": "gpt-6.3-astra",
+   "table_id": "t6283de14be475a3a911a6eb6c",
+   "value": 0.9596602972399151,
+   "effort": null,
+   "source": "Kaggle",
+   "source_url": "https://www.kaggle.com/api/v1/benchmarks/google/facts-search/leaderboard",
+   "locator": "rows[1] Score",
+   "benchmark": "FACTS Search / taskVersion 7 / Score",
+   "source_sha256": "caadf12687abfd3437d928d8b228b55b329d46291cb3e1075b84836346210032"
+  },
+  {
+   "model": "gpt-6-3-astra",
+   "raw_model": "gpt-6.3-astra",
+   "table_id": "t62e507fb2146507f8bb0603b9",
+   "value": 0.5972037283621837,
+   "effort": null,
+   "source": "Kaggle",
+   "source_url": "https://www.kaggle.com/api/v1/benchmarks/google/facts-multimodal/leaderboard",
+   "locator": "rows[3] Score",
+   "benchmark": "FACTS Multimodal / taskVersion 8 / Score",
+   "source_sha256": "df5ccdf3991a79c9e3610e15094409ce5a40d8b089a3a2fb34f953ebcd0c9373"
+  },
+  {
+   "model": "gpt-6-3-astra",
+   "raw_model": "gpt-6.3-astra",
+   "table_id": "tded6e13849dfb215ae43cb6f",
+   "value": 0.6192419825072887,
+   "effort": null,
+   "source": "Kaggle",
+   "source_url": "https://www.kaggle.com/api/v1/benchmarks/google/facts-grounding/leaderboard",
+   "locator": "rows[21] Score",
+   "benchmark": "FACTS Grounding / taskVersion 4 / Score",
+   "source_sha256": "b50f2073132918ed95e49f27c52ce3caade1a320c2c52ac8185e1249a5fb58f7"
+  },
+  {
+   "model": "gpt-6-3-astra",
+   "raw_model": "gpt-6.3-astra",
+   "table_id": "t62c67bf789b6ae5cea2cf443c",
+   "value": 0.7631441957313899,
+   "effort": null,
+   "source": "Kaggle",
+   "source_url": "https://www.kaggle.com/api/v1/benchmarks/deepmind/simpleqa-verified/leaderboard",
+   "locator": "rows[1] simpleqa_verified_task",
+   "benchmark": "SimpleQA Verified / Kaggle taskVersion 7",
+   "source_sha256": "993d19e3ac041376662aa28f1cf7f696b3d6536f5dd50fb0f3e1f8bfe067f8fd"
+  },
   {
    "model": "gpt-6-3-astra",
    "raw_model": "gpt-6.3-astra",
@@ -8298,6 +8503,8 @@
   }
  ],
  "changes": [
+  "新模型 DeepSeek V4.1 Flash-1214（DeepSeek，12-14 发布，接替 1017 版，API 仍用 deepseek-flash）：目前只有 LiveBench（2026-11-06 版）测了它，共 6 项。同一期里与 1017 版相比，6 项中 5 项更高（长程智能体 0.458 对 0.388，浏览器 0.708 对 0.672，研究 0.824 对 0.786，推理 0.911 对 0.891，代码 0.811 对 0.804），数据分析持平。它在每个领域都只有 1 个评测族，按网站规则暂不上榜；把「评测族」筛选调到 1 可以看到它。DeepSeek 发布页只列了新版本自己的分数，没有对照模型，厂商自报规则用不上。",
+  "GPT-6.3 Astra 新增 Epoch 6 项（GPQA Diamond、OTIS Mock AIME、EBR-bench、SimpleQA Verified、FrontierMath Erdős、Furniture Assembly）和 Kaggle 5 项（FACTS 四项、SimpleQA Verified）。知识榜由第 2 降到第 4（57.8）：FACTS Grounding 0.62（GPT-6.2 Astra 0.75、Gemini 4 Neon 0.82），SimpleQA Verified 0.76（Claude Fable 5.2 0.94）。推理（64.4）、数学（62.2）、智能体（61.0）略升。综合仍第 1，60.3 → 60.4。",
   "GPT-6.3 Astra 有了数学实测：MathArena 12-12 为 ArXivMath、BrokenArXiv 的 9、10、11 月和 ArXivLean 11 月共 7 期补测了它，7 期都排第 1（11 月 ArXivLean 0.94，第 2 名 0.46）。它因此进入数学榜第 1（61.3，GPT-6.2 Astra 56.4）和综合榜第 1（60.3，Claude Fable 5.2 58.2）。12-11 起显示的数学「估计」（借用 GPT-6.2 Astra 的数学分）已撤掉。",
   "数据规则调整（项目负责人 12-13 决定）：来源刷新某一期数据时，只要题目文本和标准答案都没变、原有模型都还在，就换成完整版新表，旧表停用并保留。来源对原有模型的改判一并接受，并逐格列出；若某个模型超过 10% 的题被改动，暂不替换，交人工决定。此前的规则要求原有模型的逐题成绩完全不变。本版（v7.1.16）取代当天早些时候发布、尚未收录 ArXivLean 的 v7.1.15；在 v7.1.15 上导出的「我的尺子」仍可导入。",
   "按新规则接受了 MathArena 修正 Lean 判分带来的 6 处改判，全部由不通过改为通过：ArXivLean 11 月 GPT-6.2 Astra 1 题；ArXivLean 9 月 Gemini 4 Carbon 4 题、GPT-6.2 Sol 1 题。这些模型的数学分变化都在 0.2 分以内，名次不变。",
@@ -8325,5 +8532,5 @@
   "10 张垂直类评测表（Vals 的法律、税务、金融等 9 张与 Epoch Surface Evolver）不再计入智能体工作域，仍保留在垂直领域。",
   "停用 Epoch/MirrorCode：前沿模型之间它的方向与其余评测相反。数据保留，不参与计算。"
  ],
- "data_version": "v7.1.16"
+ "data_version": "v7.1.17"
 }
