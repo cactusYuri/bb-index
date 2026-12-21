@@ -14295,7 +14295,96 @@
    "source_sha256": "feda9f00a605cfef9fc9b7168437eeec39d34f930bd65558fa55b601bf282fb0"
   }
  ],
+ "corrections": [
+  {
+   "model": "gpt-6-1-terra",
+   "raw_model": "gpt-6-1-terra",
+   "table_id": "tf0868ec13cdd54427fba8284",
+   "old_value": 0.423200505050505,
+   "value": 0.42075101010101,
+   "effort": "max",
+   "source": "Artificial Analysis",
+   "source_url": "https://artificialanalysis.ai/models/gpt-6-1-terra",
+   "locator": "initialModels/gpt-6-1-terra/frontiercode20",
+   "benchmark": "Artificial Analysis / FrontierCode 2.0 / score",
+   "source_sha256": "3f0e797875ce18e0a11324b239d1056e93f03caf6a3eec6a52428da0a8fa332a",
+   "date": "2026-12-21"
+  },
+  {
+   "model": "grok-4-7",
+   "raw_model": "grok-4-7",
+   "table_id": "tf0868ec13cdd54427fba8284",
+   "old_value": 0.287,
+   "value": 0.288764141414141,
+   "effort": "xhigh",
+   "source": "Artificial Analysis",
+   "source_url": "https://artificialanalysis.ai/models/grok-4-7",
+   "locator": "initialModels/grok-4-7/frontiercode20",
+   "benchmark": "Artificial Analysis / FrontierCode 2.0 / score",
+   "source_sha256": "3f0e797875ce18e0a11324b239d1056e93f03caf6a3eec6a52428da0a8fa332a",
+   "date": "2026-12-21"
+  },
+  {
+   "model": "k2-horizon-375b-a23b",
+   "raw_model": "k2-horizon-375b-a23b",
+   "table_id": "tf0868ec13cdd54427fba8284",
+   "old_value": 0.118471464646465,
+   "value": 0.116441666666667,
+   "effort": "high",
+   "source": "Artificial Analysis",
+   "source_url": "https://artificialanalysis.ai/models/k2-horizon-375b-a23b",
+   "locator": "initialModels/k2-horizon-375b-a23b/frontiercode20",
+   "benchmark": "Artificial Analysis / FrontierCode 2.0 / score",
+   "source_sha256": "3f0e797875ce18e0a11324b239d1056e93f03caf6a3eec6a52428da0a8fa332a",
+   "date": "2026-12-21"
+  },
+  {
+   "model": "glm-5-3-flash",
+   "raw_model": "glm-5-3-flash",
+   "table_id": "tf0868ec13cdd54427fba8284",
+   "old_value": 0.176070454545455,
+   "value": 0.172010858585859,
+   "effort": "max",
+   "source": "Artificial Analysis",
+   "source_url": "https://artificialanalysis.ai/leaderboards/models",
+   "locator": "initialModels/19496b81-9f41-4214-a77a-1df803b3c5ae/scores/frontiercode-2-0",
+   "benchmark": "Artificial Analysis / FrontierCode 2.0 / score",
+   "source_sha256": "4165b78794fd0198f9e6d23365a5987ceb6b08cc18a5be07ea79695097ef6706",
+   "date": "2026-12-21"
+  },
+  {
+   "model": "beam-1-0",
+   "raw_model": "reflection-beam",
+   "table_id": "tf0868ec13cdd54427fba8284",
+   "old_value": 0.0553143939393939,
+   "value": 0.0508005050505051,
+   "effort": null,
+   "source": "Artificial Analysis",
+   "source_url": "https://artificialanalysis.ai/models/reflection-beam",
+   "locator": "initialModels/reflection-beam/frontiercode20",
+   "benchmark": "Artificial Analysis / FrontierCode 2.0 / score",
+   "source_sha256": "3f0e797875ce18e0a11324b239d1056e93f03caf6a3eec6a52428da0a8fa332a",
+   "date": "2026-12-21"
+  },
+  {
+   "model": "jt-4-1-flash-236b-a21b",
+   "raw_model": "jt-4-1-flash-236b-a21b",
+   "table_id": "t81e0b6215b5054737a074f3e",
+   "old_value": 0.0303030303030303,
+   "value": 0.156565656565657,
+   "effort": null,
+   "source": "Artificial Analysis",
+   "source_url": "https://artificialanalysis.ai/leaderboards/models",
+   "locator": "initialModels/b268d7c1-5a0b-41c1-9590-1d89e66cf156/scores/terminalbench-4-0",
+   "benchmark": "Artificial Analysis / Terminal-Bench 4.0 / score",
+   "source_sha256": "4165b78794fd0198f9e6d23365a5987ceb6b08cc18a5be07ea79695097ef6706",
+   "date": "2026-12-21"
+  }
+ ],
  "changes": [
+  "数学估计调整：Claude Opus 5.6 改按 Claude Fable 5.2 估计（46.9 → 50.1），Claude Sonnet 5.6 改按 Opus 5.6 估计（44.0 → 50.1）。综合分 60.5 → 61.0、54.9 → 55.9，名次仍是第 2 和第 6。两者仍标「估计」，有实测后撤掉。",
+  "按 Artificial Analysis 的重评更新 6 个旧成绩。FrontierCode 2.0：GPT-6.1 Terra 0.423 → 0.421，Grok 4.7 0.287 → 0.289，K2 Horizon 375B 0.118 → 0.116，GLM 5.3 Flash 0.176 → 0.172，Beam 1.0 0.055 → 0.051。Terminal-Bench 4.0：JT 4.1 Flash 0.030 → 0.157。",
+  "更正带来的名次变化很小：JT 4.1 Flash 智能体 95 → 92，GLM 5.3 Flash 代码 53 → 55，综合榜前 50 名不变。",
   "新模型 Claude Opus 5.6 与 Claude Sonnet 5.6（Anthropic）：Opus 5.6 代码第 1、知识第 2、推理与智能体第 3、科学第 4；Sonnet 5.6 代码与知识第 4、智能体与科学第 5、推理第 10。两者的代码目前都只有 2 个评测族，名次还会变。",
   "两者还没有独立的数学实测，数学暂按各自前代 Claude Opus 5.5、Claude Sonnet 5.5 的分数估计，一律标「估计」；据此综合第 2（60.5）和第 6（54.9）。正式成绩到位后撤掉估计。",
   "新模型 GPT-Ada（OpenAI）：推理第 1（74.4）、智能体第 1（67.8）、数学第 2（58.4），代码等领域缺测，不进综合榜。新模型 Mistral 5 Nano（Mistral）：综合第 37。",
@@ -14344,5 +14433,5 @@
   "10 张垂直类评测表（Vals 的法律、税务、金融等 9 张与 Epoch Surface Evolver）不再计入智能体工作域，仍保留在垂直领域。",
   "停用 Epoch/MirrorCode：前沿模型之间它的方向与其余评测相反。数据保留，不参与计算。"
  ],
- "data_version": "v7.1.20"
+ "data_version": "v7.1.21"
 }
